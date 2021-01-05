@@ -38,3 +38,48 @@ Ako je vaš odgovor na pitanje (*) da:
 > * datum vršenja pregleda
 2. Da li želite da korisniku koji je zakazao pregled omogućite prikaz izvještaja?
 
+
+## Odgovori
+
+1. Ovu aplikaciju koristi uposlenik u firmi koja nudi tehnički pregled vozila. Ovoj aplikaciji ne mogu pristupiti klijenti firme / vlasnici vozila. Uz to je još potrebno da se može zapisati rezultat tehničkog pregleda vozila.
+2. Nije potrebno poznavati da postoji druge stanice. Ova aplikacija treba da bude namijenjena za jednu stanicu. Ovo znači da treba aplikacija znati o mjestu te stanice za pregled i neke osnovne informacije kao što su ime firme i radno vrijeme. 
+
+----------------------------------------------------------------------------------------------
+
+1. Uposlenik unosi sve podatke. Podaci o vlasniku vozila. Podaci o autu. Podaci o pregledu i ishodu pregleda.
+2. Uposlenik o osobi unosi ime, prezime, broj lične karte. O vozilu su potrebni sljedeći podaci: 
+ - Marka i tip vozila, 
+ - jačina motora u kW, 
+ - tip goriva, 
+ - kategorija vozila, 
+ - broj vrata,
+ - broj sjedišta, 
+ - godište vozila,
+ - boja vozila,
+ - kubikaža motora 
+ - broj motora,
+ - broj šasije
+ O pregledu je potrebno zabilježiti sljedeće podatke:
+ - Da li je auto tehinčki ispravno i spremno za izlazak na cestu?
+ - Da li zadovoljava ekološku kategoriju koja mu je dodijeljena?
+3. Aplikaciji pristupaju zaposlenici i imat će samo jednu šifru koju samo oni znaju.
+4. Zakazivanje i otkazivanje pregleda vrši zaposlenik i može otkazati pregled koji se još nije desio.
+----------------------------------------------------------------------------------------------------
+
+1. Jeste.
+2. Ne.
+3. Ovo sve unosi uposlenik.
+4. Nema stanice.
+
+-------------------------------------------------------------------------------------------
+
+1. Ne postoji pojam stanice.
+2. -
+3. odgovoreno iznad.
+4. Potrebno je.
+5. Da.
+
+-------------------------------------------------------------------------------------------
+
+1. Odgovoreno iznad.
+2. Da.
